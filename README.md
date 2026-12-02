@@ -9,6 +9,13 @@
 > **Replace $1,200+/mo in recurring browser-intelligence SaaS subscriptions with 100% client-side Manifest V3 Chrome, Edge & Brave Side Panel extensions.**
 > Zero cloud scraping servers · Zero cookie theft · Free tier on every tool · One-time Lifetime All-Access Pass ($59).
 
+## Live on Chrome Web Store & Self-Healing Architecture
+
+- **LeadHarvest (LIVE on Chrome Web Store):** [Install Free (40 Google Maps Leads/Day)](https://chromewebstore.google.com/detail/leadharvest/iiahkjadofbfnlhahabpnpllfaognkic) — Live Google Maps extractor with 1-click **No-Website Only** agency filter & local website/email crawler ([vs Maps2Sheets](https://dockpane.com/vs/maps2sheets-alternative?utm_source=github&utm_medium=readme&utm_campaign=catalog) · [vs Outscraper](https://dockpane.com/vs/outscraper-alternative?utm_source=github&utm_medium=readme&utm_campaign=catalog) · [vs Instant Data Scraper](https://dockpane.com/vs/instant-data-scraper-alternative?utm_source=github&utm_medium=readme&utm_campaign=catalog)).
+- **CreatorRadar (LIVE on Chrome Web Store):** [Install Free (10 Creator Audits/Day)](https://chromewebstore.google.com/detail/creatorradar/hkngdnfgopcceblmghjddhbkcnpbnabk) — TikTok & Instagram 15-video organic reach auditor + local Linktree/Beacons email extractor.
+- **Self-Healing Remote DOM Selectors:** All 40 extensions pull lightweight selector configs from Cloudflare Edge (`https://dockpane.com/api/selectors/<tool-id>`) backed by automated daily DOM Canary checks, so target-site UI updates (Google Maps, Meta Ad Library, TikTok, Shopify) recover immediately without waiting for Chrome Web Store re-review.
+- **Zero-Cookie & Zero-OAuth Privacy:** Strict Manifest V3 local execution (`chrome.storage.local`), zero login cookie harvesting, zero Google Drive OAuth scopes.
+
 ---
 
 ## Browse By Target Platform (16 Hubs)
