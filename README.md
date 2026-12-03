@@ -1,7 +1,8 @@
-# DockPane Studio — 40+ Local-First Chrome Side Panel Extensions
+# DockPane Studio — 10 All-in-One Flagship Chrome Extensions (40+ Growth Modules)
 
 [![Website](https://img.shields.io/badge/Website-dockpane.com-10b981?style=flat-square)](https://dockpane.com/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
-[![Tools](https://img.shields.io/badge/Extensions-40%2B_Local--First-6366f1?style=flat-square)](https://dockpane.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
+[![Flagships](https://img.shields.io/badge/Flagship_Suites-10_All--in--One-6366f1?style=flat-square)](https://dockpane.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
+[![Modules](https://img.shields.io/badge/Built--in_Modules-40%2B-10b981?style=flat-square)](https://dockpane.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
 [![Platforms](https://img.shields.io/badge/Platform_Hubs-16-0ea5e9?style=flat-square)](https://dockpane.com/for/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
 [![Workflows](https://img.shields.io/badge/B2B_Workflows-8-f59e0b?style=flat-square)](https://dockpane.com/workflows/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
 [![RSS Feed](https://img.shields.io/badge/RSS-Feed-f97316?style=flat-square)](https://dockpane.com/feed.xml)
@@ -93,50 +94,42 @@
 
 ---
 
-## Complete Extension Directory (40 Extensions)
+## Core Flagship All-in-One Suites (10 Suites)
+
+| Code | Flagship Extension (+ Bundled Tabs) | Category | Core Capability |
+|---|---|---|---|
+| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ MapRank) | Lead Gen & Sales | Google Maps 6-in-1 Agency OS: Leads, Emails, Website Pixel Audit, Socials, PDF Report & Map Pack SEO |
+| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ReelRadar, TikShopSpy) | Creator & Social | TikTok & IG 7-in-1 Creator OS: KOL Emails, Fair Rate Card, Buyer-Intent, Brand Radar, CRM, Reels & Shop GMV |
+| `SP-03` | [**ShopPulse**](https://dockpane.com/tools/shop-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ AmzMargin, BookPulse, MerchRadar) | E-Commerce | Amazon & Etsy 4-in-1 Seller Suite: Reviews, 13 Etsy Tags, FBA Margin, KDP & POD Check |
+| `AV-04` | [**AdVault**](https://dockpane.com/tools/ad-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Ad Intelligence | Meta & TikTok Winning Ad Filter & Swipe File Saver |
+| `SS-06` | [**SerpScout**](https://dockpane.com/tools/serp-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SchemaSpy, PageSpeedCRO, TechStack) | SEO & Growth | 4-in-1 SEO & Web Audit Suite: Google SERP Weak Spots, JSON-LD Schema, CRO & Tech Stack |
+| `YT-07` | [**TubeGap**](https://dockpane.com/tools/tube-gap?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SponsorRadar) | Creator & Social | 2-in-1 YouTube Growth Suite: Viral Outlier Finder & Active Brand Sponsor Radar |
+| `SH-08` | [**StoreXray**](https://dockpane.com/tools/store-xray?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce | Shopify Best-Seller Spy, Theme Detector & Product Exporter |
+| `RD-09` | [**SubSignal**](https://dockpane.com/tools/sub-signal?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Reddit Buyer-Intent Finder & Audience Pain-Point Exporter |
+| `UW-10` | [**BidShield**](https://dockpane.com/tools/bid-shield?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ FiverrRadar) | Freelance & Agencies | 2-in-1 Freelancer Suite: Upwork Client Auditor & Fiverr Low-Competition Gig Radar |
+| `LI-12` | [**SignalPost**](https://dockpane.com/tools/signal-post?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ApolloClean, QuickClose) | Lead Gen & Sales | 3-in-1 LinkedIn B2B Outbound Suite: Comment Leads, List Cleaner & 1-Click DM Templates |
+
+## Bonus Direct-Download Suites (17 Tools)
 
 | Code | Extension | Category | Core Capability |
 |---|---|---|---|
-| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `SP-03` | [**ShopPulse**](https://dockpane.com/tools/shop-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `AV-04` | [**AdVault**](https://dockpane.com/tools/ad-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Ad Intelligence |  |
-| `QC-05` | [**QuickClose**](https://dockpane.com/tools/quick-close?utm_source=github&utm_medium=readme&utm_campaign=catalog) | CRM & Productivity |  |
-| `SS-06` | [**SerpScout**](https://dockpane.com/tools/serp-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth |  |
-| `YT-07` | [**TubeGap**](https://dockpane.com/tools/tube-gap?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `SH-08` | [**StoreXray**](https://dockpane.com/tools/store-xray?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `RD-09` | [**SubSignal**](https://dockpane.com/tools/sub-signal?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `UW-10` | [**BidShield**](https://dockpane.com/tools/bid-shield?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Freelance & Agencies |  |
-| `RE-11` | [**DealMath**](https://dockpane.com/tools/deal-math?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Real Estate |  |
-| `LI-12` | [**SignalPost**](https://dockpane.com/tools/signal-post?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `RV-13` | [**ChurnScout**](https://dockpane.com/tools/churn-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | B2B Intelligence |  |
-| `KD-14` | [**BookPulse**](https://dockpane.com/tools/book-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Publishing & POD |  |
-| `GH-15` | [**GitTalent**](https://dockpane.com/tools/git-talent?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Recruiting & HR |  |
-| `AB-16` | [**StayPulse**](https://dockpane.com/tools/stay-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Real Estate |  |
-| `PD-17` | [**MerchRadar**](https://dockpane.com/tools/merch-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Publishing & POD |  |
-| `AT-18` | [**RoleMatch**](https://dockpane.com/tools/role-match?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Career & Productivity |  |
-| `XW-19` | [**ThreadVault**](https://dockpane.com/tools/thread-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `PR-20` | [**PitchRadar**](https://dockpane.com/tools/pitch-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth |  |
-| `MW-21` | [**MailWarm**](https://dockpane.com/tools/mail-warm?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `TS-22` | [**TechStack**](https://dockpane.com/tools/tech-stack?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `AC-23` | [**ApolloClean**](https://dockpane.com/tools/apollo-clean?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `CL-24` | [**ClutchScout**](https://dockpane.com/tools/clutch-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `LP-25` | [**LaunchPulse**](https://dockpane.com/tools/launch-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `RR-26` | [**ReelRadar**](https://dockpane.com/tools/reel-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `TK-27` | [**TikShopSpy**](https://dockpane.com/tools/tikshop-spy?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `AM-28` | [**AmzMargin**](https://dockpane.com/tools/amz-margin?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `EB-29` | [**EbayPulse**](https://dockpane.com/tools/ebay-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `PT-30` | [**PinTrend**](https://dockpane.com/tools/pin-trend?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `PS-31` | [**PageSpeedCRO**](https://dockpane.com/tools/pagespeed-cro?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth |  |
-| `SC-32` | [**SchemaSpy**](https://dockpane.com/tools/schema-spy?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth |  |
-| `FV-33` | [**FiverrRadar**](https://dockpane.com/tools/fiverr-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Freelance & Agency |  |
-| `PV-34` | [**PromptVault**](https://dockpane.com/tools/prompt-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Career & Productivity |  |
-| `CY-35` | [**CourseSpy**](https://dockpane.com/tools/course-spy?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `SU-36` | [**SupplierScout**](https://dockpane.com/tools/supplier-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce |  |
-| `SR-37` | [**SponsorRadar**](https://dockpane.com/tools/sponsor-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social |  |
-| `GB-38` | [**GovBidScout**](https://dockpane.com/tools/govbid-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales |  |
-| `CG-39` | [**ClauseGuard**](https://dockpane.com/tools/clause-guard?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Freelance & Agency |  |
-| `MP-40` | [**MapRank**](https://dockpane.com/tools/map-rank?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth |  |
+| `RE-11` | [**DealMath**](https://dockpane.com/tools/deal-math?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Real Estate | Zillow & Redfin Cash-Flow, Cap Rate & Flip Calculator |
+| `RV-13` | [**ChurnScout**](https://dockpane.com/tools/churn-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | B2B Intelligence | G2, Capterra & Trustpilot Competitor Weakness & Lead Miner |
+| `GH-15` | [**GitTalent**](https://dockpane.com/tools/git-talent?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Recruiting & HR | GitHub Developer Email Finder, Tech Stack Scorer & ATS Exporter |
+| `AB-16` | [**StayPulse**](https://dockpane.com/tools/stay-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Real Estate | Airbnb Occupancy Estimator, Arbitrage & Host Amenity Auditor |
+| `AT-18` | [**RoleMatch**](https://dockpane.com/tools/role-match?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Career & Productivity | Instant ATS Resume Keyword Gap Scanner & Local Job Tracker |
+| `XW-19` | [**ThreadVault**](https://dockpane.com/tools/thread-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social | X (Twitter) & Substack Outlier Post Spy & Local Bookmark Vault |
+| `PR-20` | [**PitchRadar**](https://dockpane.com/tools/pitch-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) | SEO & Growth | Podcast, Substack & Blog Sponsor Spy & Host Contact Finder |
+| `MW-21` | [**MailWarm**](https://dockpane.com/tools/mail-warm?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Domain DNS (SPF/DKIM/DMARC) & Cold Email Spam-Trigger Auditor |
+| `CL-24` | [**ClutchScout**](https://dockpane.com/tools/clutch-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Clutch, GoodFirms & B2B Directory Agency Lead Extractor |
+| `LP-25` | [**LaunchPulse**](https://dockpane.com/tools/launch-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Product Hunt, Hacker News & Indie Maker Lead Miner |
+| `EB-29` | [**EbayPulse**](https://dockpane.com/tools/ebay-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce | eBay & Mercari Sell-Through Rate (STR%) & Flip Profit Analyzer |
+| `PT-30` | [**PinTrend**](https://dockpane.com/tools/pin-trend?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social | Pinterest Viral Pin Save-Ratio, Outbound Funnel & Keyword Miner |
+| `PV-34` | [**PromptVault**](https://dockpane.com/tools/prompt-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Career & Productivity | Universal AI /Slash Prompt Library & Variable Runner |
+| `CY-35` | [**CourseSpy**](https://dockpane.com/tools/course-spy?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Creator & Social | Skool, Udemy & Kajabi Community MRR & Curriculum Gap Analyzer |
+| `SU-36` | [**SupplierScout**](https://dockpane.com/tools/supplier-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce | Alibaba Verified Factory Filter, MOQ & Landed-Cost Calculator |
+| `GB-38` | [**GovBidScout**](https://dockpane.com/tools/govbid-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | SAM.gov, Grants & Municipal RFP Set-Aside & Deadline Scorer |
+| `CG-39` | [**ClauseGuard**](https://dockpane.com/tools/clause-guard?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Freelance & Agency | Instant SaaS Contract, NDA & Freelance SOW Red-Flag Scanner |
 
 ---
 
