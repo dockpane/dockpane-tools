@@ -98,8 +98,8 @@
 
 | Code | Flagship Extension (+ Bundled Tabs) | Category | Core Capability |
 |---|---|---|---|
-| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ MapRank) | Lead Gen & Sales | Google Maps 6-in-1 Agency OS: Leads, Emails, Website Pixel Audit, Socials, PDF Report & Map Pack SEO |
-| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ReelRadar, TikShopSpy) | Creator & Social | TikTok & IG 7-in-1 Creator OS: KOL Emails, Fair Rate Card, Buyer-Intent, Brand Radar, CRM, Reels & Shop GMV |
+| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ MapRank, lh-pixel-audit, lh-socials, lh-pdf-pitch, lh-batch-city) | Lead Gen & Sales | Google Maps 6-in-1 Agency OS: Leads, Emails, Website Pixel Audit, Socials, PDF Report & Map Pack SEO |
+| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ReelRadar, TikShopSpy, cr-rate-card, cr-buyer-intent, cr-brand-radar, cr-deal-crm) | Creator & Social | TikTok & IG 7-in-1 Creator OS: KOL Emails, Fair Rate Card, Buyer-Intent, Brand Radar, CRM, Reels & Shop GMV |
 | `SP-03` | [**ShopPulse**](https://dockpane.com/tools/shop-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ AmzMargin, BookPulse, MerchRadar) | E-Commerce | Amazon & Etsy 4-in-1 Seller Suite: Reviews, 13 Etsy Tags, FBA Margin, KDP & POD Check |
 | `AV-04` | [**AdVault**](https://dockpane.com/tools/ad-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Ad Intelligence | Meta & TikTok Winning Ad Filter & Swipe File Saver |
 | `SS-06` | [**SerpScout**](https://dockpane.com/tools/serp-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SchemaSpy, PageSpeedCRO, TechStack) | SEO & Growth | 4-in-1 SEO & Web Audit Suite: Google SERP Weak Spots, JSON-LD Schema, CRO & Tech Stack |
