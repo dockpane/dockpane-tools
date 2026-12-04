@@ -67,6 +67,7 @@
 - [**Free Cold Email Spam-Trigger Checker & SPF/DMARC Record Generator**](https://dockpane.com/free-tools/cold-email-deliverability-checker?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Score cold email copy 0–100 for spam triggers, link traps, and length before sending—plus generate clean SPF & DMARC DNS records in 1 click. Runs 100% locally in your browser.
 - [**B2B SaaS Subscription Savings Calculator (vs. Local Browser Stack)**](https://dockpane.com/free-tools/saas-stack-savings-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Select the lead-gen, SEO, ad-spy, and creator tools you pay for monthly to calculate your exact annual SaaS burn and how much you save switching to local-first Chrome extensions.
 - [**Free YouTube Outlier Multiplier & Viral Velocity Calculator**](https://dockpane.com/free-tools/youtube-outlier-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Calculate any YouTube video’s exact Outlier Multiplier (Views ÷ Channel Median), views-per-hour velocity, and breakout potential without paying $89/mo for cloud tools.
+- [**Free TikTok & IG Influencer Fair CPM Rate Card & Fake-Follower Checker**](https://dockpane.com/free-tools/tiktok-influencer-cpm-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Calculate any TikTok or Instagram creator’s real views-to-follower reach %, detect fake/dead audiences before shipping samples, get a Fair CPM Rate Card ($Min–$Max), and copy a 1-click outreach pitch.
 
 👉 Open all free tools: **[https://dockpane.com/free-tools/](https://dockpane.com/free-tools/?utm_source=github&utm_medium=readme&utm_campaign=catalog)**
 
@@ -136,6 +137,7 @@
 ## Official Channels & Machine-Readable Feeds
 
 - **Website:** [https://dockpane.com](https://dockpane.com/?utm_source=github&utm_medium=readme&utm_campaign=catalog)
+- **Founder & Solo Builder:** Bình Nguyễn (Independent Software Engineer, Vietnam — [Meet the Founder](https://dockpane.com/#founder))
 - **YouTube Demos:** [youtube.com/@DockPaneStudio](https://www.youtube.com/@DockPaneStudio)
 - **X (Twitter):** [x.com/dockpane](https://x.com/dockpane)
 - **Facebook:** [DockPane Studio](https://www.facebook.com/profile.php?id=61596736516929)
@@ -145,4 +147,4 @@
 - **AI / LLM Index:** [dockpane.com/llms.txt](https://dockpane.com/llms.txt) · [catalog-lite.json](https://dockpane.com/data/catalog-lite.json)
 
 ---
-*Auto-compiled from DockPane Spec Registry on 2026-12-03. Built for zero-server, privacy-first browser intelligence.*
+*Auto-compiled from DockPane Spec Registry on 2026-12-04. Built for zero-server, privacy-first browser intelligence.*
