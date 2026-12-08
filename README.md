@@ -99,16 +99,16 @@
 
 | Code | Flagship Extension (+ Bundled Tabs) | Category | Core Capability |
 |---|---|---|---|
-| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ MapRank, lh-pixel-audit, lh-socials, lh-pdf-pitch, lh-batch-city) | Lead Gen & Sales | Google Maps 6-in-1 Agency OS: Leads, Emails, Website Pixel Audit, Socials, PDF Report & Map Pack SEO |
-| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ReelRadar, TikShopSpy, cr-rate-card, cr-buyer-intent, cr-brand-radar, cr-deal-crm) | Creator & Social | TikTok & IG 7-in-1 Creator OS: KOL Emails, Fair Rate Card, Buyer-Intent, Brand Radar, CRM, Reels & Shop GMV |
-| `SP-03` | [**ShopPulse**](https://dockpane.com/tools/shop-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ AmzMargin, BookPulse, MerchRadar) | E-Commerce | Amazon & Etsy 4-in-1 Seller Suite: Reviews, 13 Etsy Tags, FBA Margin, KDP & POD Check |
-| `AV-04` | [**AdVault**](https://dockpane.com/tools/ad-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Ad Intelligence | Meta & TikTok Winning Ad Filter & Swipe File Saver |
-| `SS-06` | [**SerpScout**](https://dockpane.com/tools/serp-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SchemaSpy, PageSpeedCRO, TechStack) | SEO & Growth | 4-in-1 SEO & Web Audit Suite: Google SERP Weak Spots, JSON-LD Schema, CRO & Tech Stack |
-| `YT-07` | [**TubeGap**](https://dockpane.com/tools/tube-gap?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SponsorRadar) | Creator & Social | 2-in-1 YouTube Growth Suite: Viral Outlier Finder & Active Brand Sponsor Radar |
-| `SH-08` | [**StoreXray**](https://dockpane.com/tools/store-xray?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce | Shopify Best-Seller Spy, Theme Detector & Product Exporter |
-| `RD-09` | [**SubSignal**](https://dockpane.com/tools/sub-signal?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Reddit Buyer-Intent Finder & Audience Pain-Point Exporter |
-| `UW-10` | [**BidShield**](https://dockpane.com/tools/bid-shield?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ FiverrRadar) | Freelance & Agencies | 2-in-1 Freelancer Suite: Upwork Client Auditor & Fiverr Low-Competition Gig Radar |
-| `LI-12` | [**SignalPost**](https://dockpane.com/tools/signal-post?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ApolloClean, QuickClose) | Lead Gen & Sales | 3-in-1 LinkedIn B2B Outbound Suite: Comment Leads, List Cleaner & 1-Click DM Templates |
+| `LH-01` | [**LeadHarvest**](https://dockpane.com/tools/lead-harvest?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ MapRank, lh-pixel-audit, lh-socials, lh-pdf-pitch, lh-batch-city) | Lead Gen & Sales | 6-in-1 Agency OS for Google Maps: Leads, Emails, Website Pixel Audit, Socials, PDF Report & Map Pack SEO |
+| `CR-02` | [**CreatorRadar**](https://dockpane.com/tools/creator-radar?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ReelRadar, TikShopSpy, cr-rate-card, cr-buyer-intent, cr-brand-radar, cr-deal-crm) | Creator & Social | 7-in-1 Creator OS for TikTok & IG: KOL Emails, Fair Rate Card, Buyer-Intent, Brand Radar, CRM, Reels & Shop GMV |
+| `SP-03` | [**ShopPulse**](https://dockpane.com/tools/shop-pulse?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ AmzMargin, BookPulse, MerchRadar) | E-Commerce | 4-in-1 Seller Suite for Amazon & Etsy: Reviews, 13 Etsy Tags, FBA Margin, KDP & POD Check |
+| `AV-04` | [**AdVault**](https://dockpane.com/tools/ad-vault?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Ad Intelligence | Winning Ad Filter & Swipe File Saver for Meta & TikTok Ad Libraries |
+| `SS-06` | [**SerpScout**](https://dockpane.com/tools/serp-scout?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SchemaSpy, PageSpeedCRO, TechStack) | SEO & Growth | 4-in-1 SEO & Web Audit Suite for Google Search: SERP Weak Spots, JSON-LD Schema, CRO & Tech Stack |
+| `YT-07` | [**TubeGap**](https://dockpane.com/tools/tube-gap?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ SponsorRadar) | Creator & Social | 2-in-1 Growth Suite for YouTube: Viral Outlier Finder & Active Brand Sponsor Radar |
+| `SH-08` | [**StoreXray**](https://dockpane.com/tools/store-xray?utm_source=github&utm_medium=readme&utm_campaign=catalog) | E-Commerce | Best-Seller Spy, Theme Detector & Product Exporter for Shopify |
+| `RD-09` | [**SubSignal**](https://dockpane.com/tools/sub-signal?utm_source=github&utm_medium=readme&utm_campaign=catalog) | Lead Gen & Sales | Buyer-Intent Finder & Audience Pain-Point Exporter for Reddit |
+| `UW-10` | [**BidShield**](https://dockpane.com/tools/bid-shield?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ FiverrRadar) | Freelance & Agencies | 2-in-1 Freelancer Suite for Upwork & Fiverr: Client Auditor & Low-Competition Gig Radar |
+| `LI-12` | [**SignalPost**](https://dockpane.com/tools/signal-post?utm_source=github&utm_medium=readme&utm_campaign=catalog) (+ ApolloClean, QuickClose) | Lead Gen & Sales | 3-in-1 B2B Outbound Suite for LinkedIn: Comment Leads, List Cleaner & 1-Click DM Templates |
 
 ## Bonus Direct-Download Suites (17 Tools)
 
@@ -147,4 +147,4 @@
 - **AI / LLM Index:** [dockpane.com/llms.txt](https://dockpane.com/llms.txt) · [catalog-lite.json](https://dockpane.com/data/catalog-lite.json)
 
 ---
-*Auto-compiled from DockPane Spec Registry on 2026-12-05. Built for zero-server, privacy-first browser intelligence.*
+*Auto-compiled from DockPane Spec Registry on 2026-12-08. Built for zero-server, privacy-first browser intelligence.*
