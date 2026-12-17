@@ -158,4 +158,4 @@
 - **AI / LLM Index:** [dockpane.com/llms.txt](https://dockpane.com/llms.txt) · [catalog-lite.json](https://dockpane.com/data/catalog-lite.json)
 
 ---
-*Auto-compiled from DockPane Spec Registry on 2026-12-16. Built for zero-server, privacy-first browser intelligence.*
+*Auto-compiled from DockPane Spec Registry on 2026-12-17. Built for zero-server, privacy-first browser intelligence.*
