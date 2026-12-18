@@ -79,6 +79,7 @@
 - [**YouTube Shorts & Longform US RPM Earnings Calculator (Tier-1 vs Global)**](https://dockpane.com/free-tools/youtube-shorts-rpm-earnings-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Estimate monthly & annual YouTube Partner Program ad revenue comparing Tier-1 US RPM against global averages across Shorts and Longform views.
 - [**Stripe vs Gumroad Net Payout & Fee Comparison Calculator (2026)**](https://dockpane.com/free-tools/stripe-gumroad-fee-net-revenue-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Compare exact net take-home revenue per sale and per 100 orders between Stripe (2.9% + $0.30) and Gumroad (10% + $0.50) — including Merchant of Record tax tradeoff.
 - [**Local SEO Lead Calculator**](https://dockpane.com/free-tools/local-seo-lead-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Calculate the potential value of local SEO leads with our free Local SEO Lead Calculator. Simply input your desired metrics and get instant results.
+- [**Local SEO Lead ROI Calculator**](https://dockpane.com/free-tools/local-seo-lead-roi-calculator?utm_source=github&utm_medium=readme&utm_campaign=catalog) — Calculate the ROI of your local SEO lead generation efforts with this free instant browser calculator. Get accurate estimates of your lead generation costs and revenue.
 
 👉 Open all free tools: **[https://dockpane.com/free-tools/](https://dockpane.com/free-tools/?utm_source=github&utm_medium=readme&utm_campaign=catalog)**
 
